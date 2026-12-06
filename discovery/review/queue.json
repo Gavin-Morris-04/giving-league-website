@@ -2,91 +2,6 @@
   "_comment": "Listings waiting for a ✅ or ❌ on the open review issue. Written by scripts/review/cli.ts.",
   "items": [
     {
-      "type": "event",
-      "sourceUrl": "https://runsignup.com/Race/LA/Zachary/ZacharyCharityLeagueChasingSanta5K",
-      "checked": "Date (December 5, 2026), 8:30 AM 5K start, Zachary High School location and registration link are on the RunSignup page; age rules aren't stated and the page shows two different price lists.",
-      "listing": {
-        "name": "Chasing Santa 5K — Zachary",
-        "host": "Zachary Charity League",
-        "hostUrl": "https://runsignup.com/Race/LA/Zachary/ZacharyCharityLeagueChasingSanta5K",
-        "summary": "A family-friendly holiday 5K and half-mile kids run in Zachary supporting the Zachary Charity League.",
-        "description": "The Zachary Charity League's Chasing Santa 5K starts and ends at Zachary High School, with a half-mile kids run before it. The race page says proceeds go toward scholarships, teacher grants and Snack Packs for Kids. Register online.",
-        "type": "walk_run",
-        "cause": "youth",
-        "cityKey": "baton-rouge",
-        "location": "Zachary High School, Zachary",
-        "recurrence": "annual",
-        "typicalMonths": [
-          12
-        ],
-        "typicalTiming": "Held in early December",
-        "confirmed": {
-          "startDate": "2026-12-05",
-          "time": "8:30 AM",
-          "source": "runsignup.com/Race/LA/Zachary/ZacharyCharityLeagueChasingSanta5K (“December 5, 2026”, 5K at 8:30 AM)"
-        },
-        "participation": [
-          "participate",
-          "fundraise"
-        ],
-        "cost": "paid",
-        "audience": {
-          "highSchool": "unverified",
-          "college": "unverified",
-          "note": "The page calls the race family friendly but doesn't state age rules."
-        },
-        "registrationUrl": "https://runsignup.com/Race/Register/?raceId=154932",
-        "infoUrl": "https://runsignup.com/Race/LA/Zachary/ZacharyCharityLeagueChasingSanta5K"
-      },
-      "id": "44d4728130",
-      "slug": "chasing-santa-5k-zachary-2026",
-      "foundOn": "2026-11-24",
-      "issue": 8,
-      "state": "pending"
-    },
-    {
-      "type": "event",
-      "sourceUrl": "https://runsignup.com/Race/Info/LA/Hammond/RR2022",
-      "checked": "Date (December 5, 2026), Cate Square Park start/finish, beneficiary and registration link are on the RunSignup race page; start time, prices and age rules aren't stated.",
-      "listing": {
-        "name": "Reindeer Run — Hammond",
-        "host": "Restoration House Pregnancy Resource Center",
-        "hostUrl": "https://runsignup.com/Race/Info/LA/Hammond/RR2022",
-        "summary": "A holiday 5K and one-mile fun run in Hammond that raises money for Restoration House Pregnancy Resource Center.",
-        "description": "The Hammond Reindeer Run is a chip-timed 5K and 1-Mile Fun Run that starts and finishes at Cate Square Park. The course goes through the historic district and out and back through Southeastern Louisiana University. The race page says proceeds support Restoration House Pregnancy Resource Center, and that registration closes when the medal supply is filled.",
-        "type": "walk_run",
-        "cause": "health",
-        "cityKey": "hammond",
-        "location": "Cate Square Park, W. Charles St., Hammond",
-        "recurrence": "annual",
-        "typicalMonths": [
-          12
-        ],
-        "typicalTiming": "Held in early December",
-        "confirmed": {
-          "startDate": "2026-12-05",
-          "source": "runsignup.com/Race/Info/LA/Hammond/RR2022 (“December 5, 2026”)"
-        },
-        "participation": [
-          "participate",
-          "fundraise"
-        ],
-        "cost": "unverified",
-        "audience": {
-          "highSchool": "unverified",
-          "college": "unverified",
-          "note": "The race page doesn't state age rules or divisions."
-        },
-        "registrationUrl": "https://runsignup.com/Race/Register/?raceId=137595",
-        "infoUrl": "https://runsignup.com/Race/Info/LA/Hammond/RR2022"
-      },
-      "id": "a8c4df78d2",
-      "slug": "reindeer-run-hammond-2026",
-      "foundOn": "2026-11-25",
-      "issue": 8,
-      "state": "pending"
-    },
-    {
       "type": "opportunity",
       "sourceUrl": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1015",
       "checked": "Date (Saturday, December 19, 2026), 9 AM–3 PM, Port Manchac, minimum age 16, the parent/guardian registration rule for ages 17 and under, and the registration form are on CRCL's event page. It is a different date from the Dec. 18 planting already published.",
@@ -128,7 +43,7 @@
       "id": "6e142f73b5",
       "slug": "maurepas-swamp-tree-planting-at-port-manchac-dec-19-2026",
       "foundOn": "2026-11-27",
-      "issue": 8,
+      "issue": 9,
       "state": "pending"
     },
     {
@@ -173,7 +88,7 @@
       "id": "86c0c15c65",
       "slug": "atchafalaya-basin-tree-planting-near-berwick-jan-16-2027",
       "foundOn": "2026-11-27",
-      "issue": 8,
+      "issue": 9,
       "state": "pending"
     },
     {
@@ -216,7 +131,7 @@
       "id": "efef0501f6",
       "slug": "jingle-bell-run-new-orleans-2026",
       "foundOn": "2026-12-02",
-      "issue": 8,
+      "issue": 9,
       "state": "pending"
     },
     {
@@ -259,7 +174,50 @@
       "id": "82c7b61a42",
       "slug": "champion-s-course-5k-lafayette-2026",
       "foundOn": "2026-12-02",
-      "issue": 8,
+      "issue": 9,
+      "state": "pending"
+    },
+    {
+      "type": "event",
+      "sourceUrl": "https://ultrasignup.com/register.aspx?eid=19866",
+      "checked": "Date (Saturday, December 12, 2026, 9:00 AM), Fontainebleau State Park location, $40 5K price and the new-toy request for the New Orleans Mission are on the organizer's UltraSignup registration page; age rules aren't published and q50races.com doesn't list this race yet.",
+      "listing": {
+        "name": "Santa on Trails 5K — Mandeville",
+        "host": "Q50 Races",
+        "hostUrl": "https://www.q50races.com",
+        "summary": "A trail 5K at Fontainebleau State Park where runners are asked to bring a new toy for the New Orleans Mission toy giveaway.",
+        "description": "Q50 Races holds its annual Santa on Trails 5K, combined this year with its 20th anniversary event, at Fontainebleau State Park in Mandeville. Participants are asked to bring a new, unwrapped toy for the New Orleans Mission toy giveaway. The park charges a separate entry fee per person.",
+        "type": "walk_run",
+        "cause": "youth",
+        "cityKey": "new-orleans",
+        "location": "Fontainebleau State Park, Mandeville",
+        "recurrence": "annual",
+        "typicalMonths": [
+          12
+        ],
+        "typicalTiming": "Held on a Saturday in early or mid December",
+        "confirmed": {
+          "startDate": "2026-12-12",
+          "time": "9:00 AM",
+          "source": "ultrasignup.com/register.aspx?eid=19866 (“Saturday, Dec 12, 2026 @ 9:00 AM”)"
+        },
+        "participation": [
+          "participate",
+          "donate_items"
+        ],
+        "cost": "paid",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "unverified",
+          "note": "The registration page doesn't state age rules."
+        },
+        "registrationUrl": "https://ultrasignup.com/register.aspx?eid=19866",
+        "infoUrl": "https://ultrasignup.com/register.aspx?eid=19866"
+      },
+      "id": "1f82a0be38",
+      "slug": "santa-on-trails-5k-mandeville-2026",
+      "foundOn": "2026-12-06",
+      "issue": 9,
       "state": "pending"
     }
   ]
