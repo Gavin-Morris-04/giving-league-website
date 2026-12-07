@@ -80,6 +80,46 @@
       "decision": "published",
       "decidedOn": "2026-11-23",
       "issue": 4
+    },
+    {
+      "id": "6e142f73b5",
+      "type": "opportunity",
+      "title": "Maurepas swamp tree planting at Port Manchac (Dec. 19)",
+      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1015",
+      "lastDay": "2026-12-19",
+      "decision": "published",
+      "decidedOn": "2026-12-06",
+      "issue": 8
+    },
+    {
+      "id": "86c0c15c65",
+      "type": "opportunity",
+      "title": "Atchafalaya Basin tree planting near Berwick (Jan. 16)",
+      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1031",
+      "lastDay": "2027-01-16",
+      "decision": "published",
+      "decidedOn": "2026-12-06",
+      "issue": 8
+    },
+    {
+      "id": "efef0501f6",
+      "type": "event",
+      "title": "Jingle Bell Run — New Orleans",
+      "url": "https://runsignup.com/Race/LA/NewOrleans/JingleBellRunNewOrleans",
+      "lastDay": "2026-12-12",
+      "decision": "published",
+      "decidedOn": "2026-12-06",
+      "issue": 8
+    },
+    {
+      "id": "82c7b61a42",
+      "type": "event",
+      "title": "Champion's Course 5K — Lafayette",
+      "url": "https://runsignup.com/Race/LA/Lafayette/ChampionSCourse5k",
+      "lastDay": "2026-12-13",
+      "decision": "published",
+      "decidedOn": "2026-12-06",
+      "issue": 8
     }
   ]
 }
