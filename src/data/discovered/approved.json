@@ -498,6 +498,47 @@
         "lastVerified": "2026-12-06",
         "provenance": "verified"
       }
+    },
+    {
+      "reviewId": "1f82a0be38",
+      "approvedOn": "2026-12-06",
+      "reviewIssue": 9,
+      "listing": {
+        "slug": "santa-on-trails-5k-mandeville-2026",
+        "name": "Santa on Trails 5K — Mandeville",
+        "host": "Q50 Races",
+        "hostUrl": "https://www.q50races.com",
+        "summary": "A trail 5K at Fontainebleau State Park where runners are asked to bring a new toy for the New Orleans Mission toy giveaway.",
+        "description": "Q50 Races holds its annual Santa on Trails 5K, combined this year with its 20th anniversary event, at Fontainebleau State Park in Mandeville. Participants are asked to bring a new, unwrapped toy for the New Orleans Mission toy giveaway. The park charges a separate entry fee per person.",
+        "type": "walk_run",
+        "cause": "youth",
+        "cityKey": "new-orleans",
+        "location": "Fontainebleau State Park, Mandeville",
+        "recurrence": "annual",
+        "typicalMonths": [
+          12
+        ],
+        "typicalTiming": "Held on a Saturday in early or mid December",
+        "confirmed": {
+          "startDate": "2026-12-12",
+          "time": "9:00 AM",
+          "source": "ultrasignup.com/register.aspx?eid=19866 (“Saturday, Dec 12, 2026 @ 9:00 AM”)"
+        },
+        "participation": [
+          "participate",
+          "donate_items"
+        ],
+        "cost": "paid",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "unverified",
+          "note": "The registration page doesn't state age rules."
+        },
+        "registrationUrl": "https://ultrasignup.com/register.aspx?eid=19866",
+        "infoUrl": "https://ultrasignup.com/register.aspx?eid=19866",
+        "lastVerified": "2026-12-06",
+        "provenance": "verified"
+      }
     }
   ]
 }

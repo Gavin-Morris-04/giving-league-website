@@ -1,48 +1,4 @@
 {
   "_comment": "Listings waiting for a ✅ or ❌ on the open review issue. Written by scripts/review/cli.ts.",
-  "items": [
-    {
-      "type": "event",
-      "sourceUrl": "https://ultrasignup.com/register.aspx?eid=19866",
-      "checked": "Date (Saturday, December 12, 2026, 9:00 AM), Fontainebleau State Park location, $40 5K price and the new-toy request for the New Orleans Mission are on the organizer's UltraSignup registration page; age rules aren't published and q50races.com doesn't list this race yet.",
-      "listing": {
-        "name": "Santa on Trails 5K — Mandeville",
-        "host": "Q50 Races",
-        "hostUrl": "https://www.q50races.com",
-        "summary": "A trail 5K at Fontainebleau State Park where runners are asked to bring a new toy for the New Orleans Mission toy giveaway.",
-        "description": "Q50 Races holds its annual Santa on Trails 5K, combined this year with its 20th anniversary event, at Fontainebleau State Park in Mandeville. Participants are asked to bring a new, unwrapped toy for the New Orleans Mission toy giveaway. The park charges a separate entry fee per person.",
-        "type": "walk_run",
-        "cause": "youth",
-        "cityKey": "new-orleans",
-        "location": "Fontainebleau State Park, Mandeville",
-        "recurrence": "annual",
-        "typicalMonths": [
-          12
-        ],
-        "typicalTiming": "Held on a Saturday in early or mid December",
-        "confirmed": {
-          "startDate": "2026-12-12",
-          "time": "9:00 AM",
-          "source": "ultrasignup.com/register.aspx?eid=19866 (“Saturday, Dec 12, 2026 @ 9:00 AM”)"
-        },
-        "participation": [
-          "participate",
-          "donate_items"
-        ],
-        "cost": "paid",
-        "audience": {
-          "highSchool": "unverified",
-          "college": "unverified",
-          "note": "The registration page doesn't state age rules."
-        },
-        "registrationUrl": "https://ultrasignup.com/register.aspx?eid=19866",
-        "infoUrl": "https://ultrasignup.com/register.aspx?eid=19866"
-      },
-      "id": "1f82a0be38",
-      "slug": "santa-on-trails-5k-mandeville-2026",
-      "foundOn": "2026-12-06",
-      "issue": 9,
-      "state": "pending"
-    }
-  ]
+  "items": []
 }
