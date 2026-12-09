@@ -1,4 +1,48 @@
 {
   "_comment": "Listings waiting for a ✅ or ❌ on the open review issue. Written by scripts/review/cli.ts.",
-  "items": []
+  "items": [
+    {
+      "type": "event",
+      "sourceUrl": "https://runsignup.com/Race/LA/LakeCharles/DoriBeeTeal5k",
+      "checked": "Date, start times, venue, prices and the virtual option are on the organizer's RunSignup page; no age rules are published and the page lists no separate foundation website.",
+      "listing": {
+        "name": "Dori Bee Teal Run 5K — Lake Charles",
+        "host": "Dori Bee Scholarship Foundation",
+        "hostUrl": "https://runsignup.com/Race/LA/LakeCharles/DoriBeeTeal5k",
+        "summary": "An inaugural 5K run/walk in Lake Charles raising money for scholarships and mentoring, held in memory of Doris \"Dori Bee\" Blanchard.",
+        "description": "The Dori Bee Scholarship Foundation hosts a 5K run/walk, a 1-mile memorial walk and a quarter-mile kids run at Washington-Marion High School. Net proceeds support scholarships, mentoring, leadership development and educational opportunities. The day also includes vendors, health information, music and family activities, and a virtual 5K is open through March 31.",
+        "type": "walk_run",
+        "cause": "youth",
+        "cityKey": "lake-charles",
+        "location": "Washington-Marion High School, Pineview St., Lake Charles",
+        "recurrence": "one_time",
+        "typicalMonths": [
+          2
+        ],
+        "typicalTiming": "Inaugural race on Saturday, February 27, 2027",
+        "confirmed": {
+          "startDate": "2027-02-27",
+          "time": "8:00 AM",
+          "source": "runsignup.com/Race/LA/LakeCharles/DoriBeeTeal5k (“February 27, 2027”)"
+        },
+        "participation": [
+          "participate",
+          "fundraise"
+        ],
+        "cost": "paid",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "unverified",
+          "note": "The page publishes no age rules; a kids run and family activities are listed."
+        },
+        "registrationUrl": "https://runsignup.com/Race/LA/LakeCharles/DoriBeeTeal5k",
+        "infoUrl": "https://runsignup.com/Race/LA/LakeCharles/DoriBeeTeal5k"
+      },
+      "id": "19692d563d",
+      "slug": "dori-bee-teal-run-5k-lake-charles-2027",
+      "foundOn": "2026-12-09",
+      "issue": 10,
+      "state": "pending"
+    }
+  ]
 }
