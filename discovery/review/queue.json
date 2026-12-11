@@ -41,7 +41,93 @@
       "id": "19692d563d",
       "slug": "dori-bee-teal-run-5k-lake-charles-2027",
       "foundOn": "2026-12-09",
-      "issue": 10,
+      "issue": 11,
+      "state": "pending"
+    },
+    {
+      "type": "event",
+      "sourceUrl": "https://runsignup.com/Race/LA/Monroe/Glory5krunwalk",
+      "checked": "Date (Sat March 27, 2027), 9 AM 5K start, venue, prices ($25 5K, free kids run for ages 5–12) and beneficiary are on the organizer's RunSignup page; no age rule is published for the 5K and registration opens Feb. 3.",
+      "listing": {
+        "name": "Glory 5K Run/Walk — Monroe",
+        "host": "Glory's Garden Foundation",
+        "hostUrl": "http://www.glorysgarden.org",
+        "summary": "A 5K run/walk and kids fun run in Monroe raising money for families with babies in the NICU.",
+        "description": "Glory's Garden Foundation hosts a 5K run/walk and a Glory Kids Fun Run for ages 5 to 12 in Monroe. Funds go to NICU families for medical expenses, travel, meals and living expenses at home. Registration is online through RunSignup and opens in early February.",
+        "type": "walk_run",
+        "cause": "health",
+        "cityKey": "monroe",
+        "location": "Sycamore St., Monroe",
+        "recurrence": "unconfirmed",
+        "typicalMonths": [
+          3
+        ],
+        "typicalTiming": "Saturday, March 27, 2027",
+        "confirmed": {
+          "startDate": "2027-03-27",
+          "time": "9:00 AM",
+          "source": "runsignup.com/Race/LA/Monroe/Glory5krunwalk (“Sat March 27, 2027”)"
+        },
+        "participation": [
+          "participate",
+          "fundraise"
+        ],
+        "cost": "varies",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "unverified",
+          "note": "The page lists no age rule for the 5K; the kids fun run is for ages 5 to 12."
+        },
+        "registrationUrl": "https://runsignup.com/Race/LA/Monroe/Glory5krunwalk",
+        "infoUrl": "https://runsignup.com/Race/LA/Monroe/Glory5krunwalk"
+      },
+      "id": "800d6e6245",
+      "slug": "glory-5k-run-walk-monroe-2027",
+      "foundOn": "2026-12-11",
+      "issue": 11,
+      "state": "pending"
+    },
+    {
+      "type": "event",
+      "sourceUrl": "https://runsignup.com/Race/LA/Natchitoches/RunBabyRun2027",
+      "checked": "Date (May 15, 2027), 8 AM start, church venue, $35 price and the Women's Resource Center beneficiary are on the organizer's RunSignup page; no age minimum is stated.",
+      "listing": {
+        "name": "Run Baby Run 5K — Natchitoches",
+        "host": "Women's Resource Center of Natchitoches",
+        "hostUrl": "https://www.wrcnatchitoches.org",
+        "summary": "A 5K run/walk and fun run in Natchitoches supporting the Women's Resource Center, which serves mothers and young children.",
+        "description": "The Women's Resource Center of Natchitoches hosts a 5K run/walk and a fun run at First Baptist Church. The center serves moms from pregnancy through their child's third birthday. The page describes the 5K as open to all experience levels and the fun run as open to participants of all ages.",
+        "type": "walk_run",
+        "cause": "youth",
+        "cityKey": "natchitoches",
+        "location": "First Baptist Church, Second St., Natchitoches",
+        "recurrence": "unconfirmed",
+        "typicalMonths": [
+          5
+        ],
+        "typicalTiming": "Saturday, May 15, 2027",
+        "confirmed": {
+          "startDate": "2027-05-15",
+          "time": "8:00 AM",
+          "source": "runsignup.com/Race/LA/Natchitoches/RunBabyRun2027 (“May 15, 2027”)"
+        },
+        "participation": [
+          "participate",
+          "fundraise"
+        ],
+        "cost": "paid",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "unverified",
+          "note": "No minimum age is stated; the fun run is described as open to participants of all ages."
+        },
+        "registrationUrl": "https://runsignup.com/Race/LA/Natchitoches/RunBabyRun2027",
+        "infoUrl": "https://runsignup.com/Race/LA/Natchitoches/RunBabyRun2027"
+      },
+      "id": "556e7201a3",
+      "slug": "run-baby-run-5k-natchitoches-2027",
+      "foundOn": "2026-12-11",
+      "issue": 11,
       "state": "pending"
     }
   ]
