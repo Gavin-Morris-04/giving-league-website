@@ -41,7 +41,7 @@
       "id": "19692d563d",
       "slug": "dori-bee-teal-run-5k-lake-charles-2027",
       "foundOn": "2026-12-09",
-      "issue": 11,
+      "issue": 12,
       "state": "pending"
     },
     {
@@ -84,7 +84,7 @@
       "id": "800d6e6245",
       "slug": "glory-5k-run-walk-monroe-2027",
       "foundOn": "2026-12-11",
-      "issue": 11,
+      "issue": 12,
       "state": "pending"
     },
     {
@@ -127,7 +127,50 @@
       "id": "556e7201a3",
       "slug": "run-baby-run-5k-natchitoches-2027",
       "foundOn": "2026-12-11",
-      "issue": 11,
+      "issue": 12,
+      "state": "pending"
+    },
+    {
+      "type": "event",
+      "sourceUrl": "https://runsignup.com/Race/LA/BatonRouge/HumanTraffickingAwareness5K",
+      "checked": "Date (Saturday, January 9, 2027), 9:00 AM start, venue, prices ($25–$30) and the awareness theme are on the organizer's RunSignup page; no age rules or named beneficiary are published, and the only organizer link is a Facebook page.",
+      "listing": {
+        "name": "Human Trafficking Awareness 5K — Baton Rouge",
+        "host": "LSTAHQ Troopers Charities",
+        "hostUrl": "https://runsignup.com/Race/LA/BatonRouge/HumanTraffickingAwareness5K",
+        "summary": "A charity 5K at the Governor's Mansion in Baton Rouge promoting human trafficking awareness.",
+        "description": "LSTAHQ Troopers Charities hosts a 5K charity run in Baton Rouge to promote human trafficking awareness. Runners can register online with or without an event shirt. The page does not name a beneficiary.",
+        "type": "walk_run",
+        "cause": "community",
+        "cityKey": "baton-rouge",
+        "location": "Louisiana Governor's Mansion, Capitol Access Rd., Baton Rouge",
+        "recurrence": "unconfirmed",
+        "typicalMonths": [
+          1
+        ],
+        "typicalTiming": "Saturday, January 9, 2027",
+        "confirmed": {
+          "startDate": "2027-01-09",
+          "time": "9:00 AM",
+          "source": "runsignup.com/Race/LA/BatonRouge/HumanTraffickingAwareness5K (“Saturday, January 9, 2027”)"
+        },
+        "participation": [
+          "participate",
+          "fundraise"
+        ],
+        "cost": "paid",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "unverified",
+          "note": "The page lists no age rules."
+        },
+        "registrationUrl": "https://runsignup.com/Race/LA/BatonRouge/HumanTraffickingAwareness5K",
+        "infoUrl": "https://runsignup.com/Race/LA/BatonRouge/HumanTraffickingAwareness5K"
+      },
+      "id": "7e03a91d14",
+      "slug": "human-trafficking-awareness-5k-baton-rouge-2027",
+      "foundOn": "2026-12-15",
+      "issue": 12,
       "state": "pending"
     }
   ]
