@@ -41,7 +41,7 @@
       "id": "19692d563d",
       "slug": "dori-bee-teal-run-5k-lake-charles-2027",
       "foundOn": "2026-12-09",
-      "issue": 12,
+      "issue": 13,
       "state": "pending"
     },
     {
@@ -84,7 +84,7 @@
       "id": "800d6e6245",
       "slug": "glory-5k-run-walk-monroe-2027",
       "foundOn": "2026-12-11",
-      "issue": 12,
+      "issue": 13,
       "state": "pending"
     },
     {
@@ -127,7 +127,7 @@
       "id": "556e7201a3",
       "slug": "run-baby-run-5k-natchitoches-2027",
       "foundOn": "2026-12-11",
-      "issue": 12,
+      "issue": 13,
       "state": "pending"
     },
     {
@@ -170,7 +170,50 @@
       "id": "7e03a91d14",
       "slug": "human-trafficking-awareness-5k-baton-rouge-2027",
       "foundOn": "2026-12-15",
-      "issue": 12,
+      "issue": 13,
+      "state": "pending"
+    },
+    {
+      "type": "event",
+      "sourceUrl": "https://runsignup.com/Race/LA/Ruston/shamrock5krun",
+      "checked": "RunSignup page shows Sat March 20, 2027, 5K at 8:45 AM, 1-mile fun run at 8:30 AM, $25 5K and $20 fun run, and the child-welfare beneficiaries; no age rules are published. The page title and footer still say 2026, so the reviewer should confirm the year.",
+      "listing": {
+        "name": "Kappa Delta Shamrock Run — Ruston",
+        "host": "Kappa Delta",
+        "hostUrl": "https://runsignup.com/Race/LA/Ruston/shamrock5krun",
+        "summary": "A 5K and one-mile fun run in Ruston raising money for child abuse prevention and a children and family services nonprofit.",
+        "description": "Kappa Delta hosts a 5K and a one-mile fun run/walk in Ruston. The page names Louisiana United Methodist Children and Family Services and Prevent Child Abuse America as beneficiaries. The park entrance fee is included in registration, and sign-in opens at 7:30 AM.",
+        "type": "walk_run",
+        "cause": "youth",
+        "cityKey": "ruston",
+        "location": "Park in Ruston",
+        "recurrence": "unconfirmed",
+        "typicalMonths": [
+          3
+        ],
+        "typicalTiming": "Saturday, March 20, 2027",
+        "confirmed": {
+          "startDate": "2027-03-20",
+          "time": "8:45 AM",
+          "source": "runsignup.com/Race/LA/Ruston/shamrock5krun (“Sat March 20, 2027”)"
+        },
+        "participation": [
+          "participate",
+          "fundraise"
+        ],
+        "cost": "paid",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "unverified",
+          "note": "The page lists no age rules."
+        },
+        "registrationUrl": "https://runsignup.com/Race/LA/Ruston/shamrock5krun",
+        "infoUrl": "https://runsignup.com/Race/Info/LA/Ruston/shamrock5krun"
+      },
+      "id": "9f6ed993b2",
+      "slug": "kappa-delta-shamrock-run-ruston-2027",
+      "foundOn": "2026-12-25",
+      "issue": 13,
       "state": "pending"
     }
   ]
