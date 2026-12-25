@@ -130,6 +130,56 @@
       "decision": "published",
       "decidedOn": "2026-12-06",
       "issue": 9
+    },
+    {
+      "id": "19692d563d",
+      "type": "event",
+      "title": "Dori Bee Teal Run 5K — Lake Charles",
+      "url": "https://runsignup.com/Race/LA/LakeCharles/DoriBeeTeal5k",
+      "lastDay": "2027-02-27",
+      "decision": "published",
+      "decidedOn": "2026-12-25",
+      "issue": 13
+    },
+    {
+      "id": "800d6e6245",
+      "type": "event",
+      "title": "Glory 5K Run/Walk — Monroe",
+      "url": "https://runsignup.com/Race/LA/Monroe/Glory5krunwalk",
+      "lastDay": "2027-03-27",
+      "decision": "published",
+      "decidedOn": "2026-12-25",
+      "issue": 13
+    },
+    {
+      "id": "556e7201a3",
+      "type": "event",
+      "title": "Run Baby Run 5K — Natchitoches",
+      "url": "https://runsignup.com/Race/LA/Natchitoches/RunBabyRun2027",
+      "lastDay": "2027-05-15",
+      "decision": "published",
+      "decidedOn": "2026-12-25",
+      "issue": 13
+    },
+    {
+      "id": "7e03a91d14",
+      "type": "event",
+      "title": "Human Trafficking Awareness 5K — Baton Rouge",
+      "url": "https://runsignup.com/Race/LA/BatonRouge/HumanTraffickingAwareness5K",
+      "lastDay": "2027-01-09",
+      "decision": "published",
+      "decidedOn": "2026-12-25",
+      "issue": 13
+    },
+    {
+      "id": "9f6ed993b2",
+      "type": "event",
+      "title": "Kappa Delta Shamrock Run — Ruston",
+      "url": "https://runsignup.com/Race/Info/LA/Ruston/shamrock5krun",
+      "lastDay": "2027-03-20",
+      "decision": "published",
+      "decidedOn": "2026-12-25",
+      "issue": 13
     }
   ]
 }
