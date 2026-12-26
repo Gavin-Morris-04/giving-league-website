@@ -1,13 +1,97 @@
 {
-  "generatedAt": "2026-11-06T22:50:22+00:00",
-  "generatedOn": "2026-11-06",
+  "generatedAt": "2026-12-26T16:49:54+00:00",
+  "generatedOn": "2026-12-26",
   "listings": {
+    "event:cajun-country-run-2026": {
+      "url": "https://runsignup.com/Race/Register/?raceId=54469",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [],
+      "reviewed_flags": 0
+    },
+    "event:champion-s-course-5k-lafayette-2026": {
+      "url": "https://runsignup.com/Race/Register/?raceId=216447",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [
+        {
+          "type": "possible_cancellation",
+          "evidence": "licy Register For Champion’s Course 5k Lafayette, LA 70503 Back to Race Website Registration Online registration is now closed for this race. If you continue to use this site, you consent to use all cookies. We use cookies to "
+        }
+      ],
+      "reviewed_flags": 0
+    },
+    "event:dasher-dancer-prancer-5k-2026": {
+      "url": "https://runsignup.com/Race/Register/?raceId=121007",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [
+        {
+          "type": "possible_cancellation",
+          "evidence": "y Register For DASHER DANCER PRANCER 5K Carencro, LA 70520 Back to Race Website Registration Online registration is now closed for this race. If you continue to use this site, you consent to use all cookies. We use cookies to "
+        }
+      ],
+      "reviewed_flags": 0
+    },
+    "event:dori-bee-teal-run-5k-lake-charles-2027": {
+      "url": "https://runsignup.com/Race/LA/LakeCharles/DoriBeeTeal5k",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [],
+      "reviewed_flags": 0
+    },
+    "event:glory-5k-run-walk-monroe-2027": {
+      "url": "https://runsignup.com/Race/LA/Monroe/Glory5krunwalk",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [],
+      "reviewed_flags": 0
+    },
     "event:habitat-baton-rouge-women-build": {
       "url": "https://habitatbrla.org/women-build/",
       "status": "ok",
       "code": 200,
       "consecutive_failures": 0,
       "flags": [],
+      "reviewed_flags": 0
+    },
+    "event:human-trafficking-awareness-5k-baton-rouge-2027": {
+      "url": "https://runsignup.com/Race/LA/BatonRouge/HumanTraffickingAwareness5K",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [],
+      "reviewed_flags": 0
+    },
+    "event:jingle-bell-run-new-orleans-2026": {
+      "url": "https://runsignup.com/Race/Register/?raceId=138917",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [
+        {
+          "type": "possible_cancellation",
+          "evidence": "26 Jingle Bell Run - New Orleans, LA New Orleans, LA 70118 Back to Race Website Registration Online registration is now closed for this race. If you continue to use this site, you consent to use all cookies. We use cookies to "
+        }
+      ],
+      "reviewed_flags": 0
+    },
+    "event:kappa-delta-shamrock-run-ruston-2027": {
+      "url": "https://runsignup.com/Race/LA/Ruston/shamrock5krun",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [
+        {
+          "type": "possible_cancellation",
+          "evidence": "o have local boutiques, artists, craftsmen, and other food items available for purchase! *If online registration is closed you may still sign up at the event starting at 7:30 am. *The race will happen rain or shine, so if "
+        }
+      ],
       "reviewed_flags": 0
     },
     "event:love-the-boot-week-2027": {
@@ -18,8 +102,53 @@
       "flags": [],
       "reviewed_flags": 1
     },
+    "event:monroe-jingle-bell-run-2026": {
+      "url": "https://runsignup.com/Race/Register/?raceId=67366",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [],
+      "reviewed_flags": 0
+    },
     "event:no-such-thing-as-impossible-bike-ride": {
       "url": "https://p2p.onecause.com/nosuchthingasimpossible",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [],
+      "reviewed_flags": 0
+    },
+    "event:reindeer-run-baton-rouge-2026": {
+      "url": "https://runsignup.com/Race/Register/?raceId=216601",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [
+        {
+          "type": "possible_cancellation",
+          "evidence": "kie Policy Register For Reindeer Run Baton Rouge, LA 70801 Back to Race Website Registration Online registration is now closed for this race. If you continue to use this site, you consent to use all cookies. We use cookies to "
+        }
+      ],
+      "reviewed_flags": 0
+    },
+    "event:run-baby-run-5k-natchitoches-2027": {
+      "url": "https://runsignup.com/Race/LA/Natchitoches/RunBabyRun2027",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [],
+      "reviewed_flags": 0
+    },
+    "event:santa-on-trails-5k-mandeville-2026": {
+      "url": "https://ultrasignup.com/register.aspx?eid=19866",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [],
+      "reviewed_flags": 0
+    },
+    "event:santa-s-hot-chocolate-run-lake-charles-2026": {
+      "url": "https://runsignup.com/Race/Register/?raceId=152948",
       "status": "ok",
       "code": 200,
       "consecutive_failures": 0,
@@ -82,6 +211,29 @@
       "flags": [],
       "reviewed_flags": 0
     },
+    "opportunity:atchafalaya-basin-tree-planting-near-berwick-2027": {
+      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1032",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [
+        {
+          "type": "age_rule_differs",
+          "found_minimum_age": 18,
+          "recorded_minimum_age": 16,
+          "evidence": ""
+        }
+      ],
+      "reviewed_flags": 0
+    },
+    "opportunity:atchafalaya-basin-tree-planting-near-berwick-jan-16-2027": {
+      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1031",
+      "status": "unreachable",
+      "code": null,
+      "consecutive_failures": 1,
+      "flags": [],
+      "reviewed_flags": 0
+    },
     "opportunity:audubon-volunteer-program": {
       "url": "https://audubonnatureinstitute.org/volunteer",
       "status": "ok",
@@ -104,6 +256,29 @@
       "code": 200,
       "consecutive_failures": 0,
       "flags": [],
+      "reviewed_flags": 0
+    },
+    "opportunity:central-wetlands-tree-planting-in-chalmette-2026": {
+      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1011",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [
+        {
+          "type": "possible_cancellation",
+          "evidence": "CRCL Main menu Home You are here Home Volunteer Event Registration & Waiver Sorry, registration for this event has ended. If you have a question about this event, please email volunteers@crcl.org . To see our upcoming ev"
+        },
+        {
+          "type": "age_rule_differs",
+          "found_minimum_age": 18,
+          "recorded_minimum_age": 14,
+          "evidence": ""
+        },
+        {
+          "type": "dated_listing_ended",
+          "evidence": "Last date was 2026-12-04. Remove this listing or update it with the organizer's new dates."
+        }
+      ],
       "reviewed_flags": 0
     },
     "opportunity:companion-animal-alliance-shelter-volunteer": {
@@ -202,6 +377,42 @@
       "flags": [],
       "reviewed_flags": 0
     },
+    "opportunity:maurepas-swamp-tree-planting-at-port-manchac-2026": {
+      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1013",
+      "status": "ok",
+      "code": 200,
+      "consecutive_failures": 0,
+      "flags": [
+        {
+          "type": "possible_cancellation",
+          "evidence": "CRCL Main menu Home You are here Home Volunteer Event Registration & Waiver Sorry, registration for this event has ended. If you have a question about this event, please email volunteers@crcl.org . To see our upcoming ev"
+        },
+        {
+          "type": "age_rule_differs",
+          "found_minimum_age": 18,
+          "recorded_minimum_age": 16,
+          "evidence": ""
+        },
+        {
+          "type": "dated_listing_ended",
+          "evidence": "Last date was 2026-12-18. Remove this listing or update it with the organizer's new dates."
+        }
+      ],
+      "reviewed_flags": 0
+    },
+    "opportunity:maurepas-swamp-tree-planting-at-port-manchac-dec-19-2026": {
+      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1015",
+      "status": "unreachable",
+      "code": null,
+      "consecutive_failures": 1,
+      "flags": [
+        {
+          "type": "dated_listing_ended",
+          "evidence": "Last date was 2026-12-19. Remove this listing or update it with the organizer's new dates."
+        }
+      ],
+      "reviewed_flags": 0
+    },
     "opportunity:ochsner-hospital-volunteer": {
       "url": "https://www.ochsner.org/giving/volunteer/volunteer-application/",
       "status": "ok",
@@ -263,7 +474,12 @@
       "status": "ok",
       "code": 200,
       "consecutive_failures": 0,
-      "flags": [],
+      "flags": [
+        {
+          "type": "dated_listing_ended",
+          "evidence": "Last date was 2026-12-25. Remove this listing or update it with the organizer's new dates."
+        }
+      ],
       "reviewed_flags": 0
     },
     "opportunity:svdp-baton-rouge-dining-room": {
@@ -279,7 +495,12 @@
       "status": "ok",
       "code": 200,
       "consecutive_failures": 0,
-      "flags": [],
+      "flags": [
+        {
+          "type": "dated_listing_ended",
+          "evidence": "Last date was 2026-12-22. Remove this listing or update it with the organizer's new dates."
+        }
+      ],
       "reviewed_flags": 0
     },
     "opportunity:volunteer-louisiana-opportunity-search": {
@@ -293,222 +514,26 @@
   },
   "candidates": [
     {
-      "id": "46980019a04b",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "CWRC Tree Planting 11.7.26",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1006",
-      "start": "2026-11-07",
-      "end": "2026-11-07",
-      "city_key": "new-orleans",
-      "city_matched_on": "Chalmette",
+      "id": "761291c0d71f",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "' Hammond Thrift Store - Monday - Saturday - 9:15a-1:15p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/-hammond-thrift-store-monday-saturday-915a-115p/?need_id=1191106",
+      "start": null,
+      "end": null,
+      "city_key": "hammond",
+      "city_matched_on": "Hammond",
       "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": true,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "5a87810dbdf5",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "CRCLecture - Standing Through the Storms: The History and Preservation of the Sabine Pass Lighthouse",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1029",
-      "start": "2026-11-10",
-      "end": "2026-11-10",
-      "city_key": "lake-charles",
-      "city_matched_on": "Lake Charles",
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
         "adults_only": false,
         "guardian_mentioned": false,
-        "snippet": ""
+        "snippet": "st be at WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Overview Do you love to organize? Volunteers at the St. Vincent"
       },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "d85331469ed8",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "CWRC Tree Planting 11.21.26",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1010",
-      "start": "2026-11-21",
-      "end": "2026-11-21",
-      "city_key": "new-orleans",
-      "city_matched_on": "Chalmette",
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": true,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "47c06d5b703e",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "CWRC Tree Planting 12.4.26",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1011",
-      "start": "2026-12-04",
-      "end": "2026-12-04",
-      "city_key": "new-orleans",
-      "city_matched_on": "Chalmette",
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": true,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "42f7fabdaf11",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "CWRC Tree Planting 12.5.26",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1012",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "city_key": "new-orleans",
-      "city_matched_on": "Chalmette",
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": true,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "424b5cb279d4",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "Maurepas Tree Planting 12.18.26",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1013",
-      "start": "2026-12-18",
-      "end": "2026-12-18",
-      "city_key": "new-orleans",
-      "city_matched_on": null,
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": true,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "40d5bf3b3321",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "Maurepas Tree Planting 12.19.26",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1015",
-      "start": "2026-12-19",
-      "end": "2026-12-19",
-      "city_key": "new-orleans",
-      "city_matched_on": null,
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": true,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "85f031f3a56f",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "Atchafalaya Tree Planting 1.14.27",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1031",
-      "start": "2027-01-14",
-      "end": "2027-01-14",
-      "city_key": "new-orleans",
-      "city_matched_on": null,
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": true,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "d57a800dff05",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "Atchafalaya Tree Planting 1.15.27",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=1032",
-      "start": "2027-01-15",
-      "end": "2027-01-15",
-      "city_key": "new-orleans",
-      "city_matched_on": null,
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": true,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "59af14cd3400",
-      "source": "crcl-events",
-      "org_slug": "crcl",
-      "kind": "event",
-      "title": "State of the Coast Conference",
-      "url": "https://connect.crcl.org/civicrm/event/info?reset=1&id=982",
-      "start": "2027-05-11",
-      "end": "2027-05-13",
-      "city_key": "new-orleans",
-      "city_matched_on": "New Orleans",
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": false,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
+      "high_school": "eligible_if_confirmed",
       "cancelled": false,
       "review": "required"
     },
@@ -535,30 +560,6 @@
       "review": "required"
     },
     {
-      "id": "e0aef474459c",
-      "source": "svdp-br-needs",
-      "org_slug": "svdp-baton-rouge",
-      "kind": "opportunity",
-      "title": "'Christmas Prep Turkey Carver- Main Campus '",
-      "url": "http://svdpbr.galaxydigital.com/need/detail/christmas-prep-turkey-carver-main-campus-/?need_id=1335976",
-      "start": null,
-      "end": null,
-      "city_key": "baton-rouge",
-      "city_matched_on": "Baton Rouge",
-      "age_rules": {
-        "ages": [
-          18
-        ],
-        "minimum_age": 18,
-        "adults_only": false,
-        "guardian_mentioned": false,
-        "snippet": "mpus ' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 18 years of age to participate in this program. Overview Help prepare a traditional Christmas D"
-      },
-      "high_school": "not_eligible",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
       "id": "1b20f228a891",
       "source": "handson-nola-needs",
       "org_slug": "handson-new-orleans",
@@ -581,90 +582,358 @@
       "review": "required"
     },
     {
-      "id": "09f1cb52e99e",
-      "source": "handson-nola-needs",
-      "org_slug": "handson-new-orleans",
+      "id": "6c2385ebd8cb",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
       "kind": "opportunity",
-      "title": "'Day of Action: Holiday Gift Wrapping'",
-      "url": "http://volunteer.handsonneworleans.org/need/detail/day-of-action-holiday-gift-wrapping/?need_id=1312791",
+      "title": "'Delivery Day Heroes '",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/delivery-day-heroes-/?need_id=1263489",
       "start": null,
       "end": null,
-      "city_key": "new-orleans",
-      "city_matched_on": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
       "age_rules": {
-        "ages": [],
-        "minimum_age": null,
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
         "adults_only": false,
         "guardian_mentioned": false,
-        "snippet": ""
+        "snippet": "roes ' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Overview: Looking for a meaningful way to stay active and make"
       },
-      "high_school": "needs_review",
+      "high_school": "eligible_if_confirmed",
       "cancelled": false,
       "review": "required"
     },
     {
-      "id": "6a9fa8264d69",
+      "id": "d358c41e06c3",
       "source": "handson-nola-needs",
       "org_slug": "handson-new-orleans",
       "kind": "opportunity",
-      "title": "'Event Support: Art Supply Giveaway'",
-      "url": "http://volunteer.handsonneworleans.org/need/detail/event-support-art-supply-giveaway/?need_id=1314185",
+      "title": "'Event Support: Earth Day Meet-up Fair'",
+      "url": "http://volunteer.handsonneworleans.org/need/detail/event-support-earth-day-meet-up-fair/?need_id=1347210",
       "start": null,
       "end": null,
       "city_key": "new-orleans",
-      "city_matched_on": null,
+      "city_matched_on": "Metairie",
       "age_rules": {
         "ages": [],
         "minimum_age": null,
-        "adults_only": false,
+        "adults_only": true,
         "guardian_mentioned": false,
         "snippet": ""
       },
-      "high_school": "needs_review",
+      "high_school": "not_eligible",
       "cancelled": false,
       "review": "required"
     },
     {
-      "id": "759b668b5a0d",
+      "id": "fe64d941476d",
       "source": "handson-nola-needs",
       "org_slug": "handson-new-orleans",
       "kind": "opportunity",
-      "title": "'HandsOn Day of Service at Van McMurray Playground'",
-      "url": "http://volunteer.handsonneworleans.org/need/detail/handson-day-of-service-at-van-mcmurray-playground/?need_id=1324890",
+      "title": "'Event Support: February Meetup Fair'",
+      "url": "http://volunteer.handsonneworleans.org/need/detail/event-support-february-meetup-fair/?need_id=1347206",
       "start": null,
       "end": null,
       "city_key": "new-orleans",
-      "city_matched_on": "New Orleans",
+      "city_matched_on": "Metairie",
       "age_rules": {
         "ages": [],
         "minimum_age": null,
-        "adults_only": false,
+        "adults_only": true,
         "guardian_mentioned": false,
         "snippet": ""
       },
-      "high_school": "needs_review",
+      "high_school": "not_eligible",
       "cancelled": false,
       "review": "required"
     },
     {
-      "id": "916b9880dad1",
-      "source": "handson-nola-needs",
-      "org_slug": "handson-new-orleans",
+      "id": "213f7812e5d9",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
       "kind": "opportunity",
-      "title": "'HandsOn Family Volunteer Day at John Ehret High School'",
-      "url": "http://volunteer.handsonneworleans.org/need/detail/handson-family-volunteer-day-at-john-ehret-high-school/?need_id=1314766",
+      "title": "'Hammond Thrift Store - Monday - Saturday - 11:30a - 3:30p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/hammond-thrift-store-monday-saturday-1130a-330p/?need_id=1191110",
       "start": null,
       "end": null,
-      "city_key": "new-orleans",
-      "city_matched_on": null,
+      "city_key": "hammond",
+      "city_matched_on": "Hammond",
       "age_rules": {
-        "ages": [],
-        "minimum_age": null,
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
         "adults_only": false,
         "guardian_mentioned": false,
-        "snippet": ""
+        "snippet": "st be at WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Overview Do you love to organize? Volunteers at the St. Vincent"
       },
-      "high_school": "needs_review",
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "bc5cc0e2b8d1",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Hammond Thrift Store - Monday - Saturday - 2:45p - 6:45p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/hammond-thrift-store-monday-saturday-245p-645p/?need_id=1191111",
+      "start": null,
+      "end": null,
+      "city_key": "hammond",
+      "city_matched_on": "Hammond",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": false,
+        "snippet": "st be at WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Overview Do you love to organize? Volunteers at the St. Vincent"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "040af00f8bf9",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Hammond Thrift Store - Sunday - 12:30p - 4:30p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/hammond-thrift-store-sunday-1230p-430p/?need_id=1191118",
+      "start": null,
+      "end": null,
+      "city_key": "hammond",
+      "city_matched_on": "Hammond",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": false,
+        "snippet": "st be at WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Overview Do you love to organize? Volunteers at the St. Vincent"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "73cab0c12c30",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Helpers of Hope'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/helpers-of-hope/?need_id=1147546",
+      "start": null,
+      "end": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": false,
+        "snippet": "L NOTE : WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate . Overview: As neighbors exit the Dining Room at St. Vincent de"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "1fa6e1ddd6bf",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Holmes Outreach Center: Donation Center 10:00a-12:00p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/holmes-outreach-center-donation-center-1000a-1200p/?need_id=1259324",
+      "start": null,
+      "end": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": true,
+        "snippet": "2:00p' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Looking for a hands-on way to make a real difference in your co"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "aad5115354ca",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Holmes Outreach Center: Donation Center 12:00p-2:00p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/holmes-outreach-center-donation-center-1200p-200p/?need_id=1259355",
+      "start": null,
+      "end": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": true,
+        "snippet": "2:00p' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Looking for a hands-on way to make a real difference in your co"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "b9b9945a58f9",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Holmes Outreach Center: Donation Center 2:00p-4:00p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/holmes-outreach-center-donation-center-200p-400p/?need_id=1259357",
+      "start": null,
+      "end": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": true,
+        "snippet": "4:00p' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Looking for a hands-on way to make a real difference in your co"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "c3d763e8e80a",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Holmes Outreach Center: Donation Center 8:00a-10:00a'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/holmes-outreach-center-donation-center-800a-1000a/?need_id=1259435",
+      "start": null,
+      "end": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": true,
+        "snippet": "0:00a' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Looking for a hands-on way to make a real difference in your co"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "9f3581229eb9",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Holmes Outreach Center: Thrift Store Monday- Saturday 11:30a-3:30p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/holmes-outreach-center-thrift-store-monday-saturday-1130a-330p/?need_id=1259464",
+      "start": null,
+      "end": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": true,
+        "snippet": "3:30p' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Looking for a hands-on way to make a real difference in your co"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "f92258444e17",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Holmes Outreach Center: Thrift Store Monday- Saturday 2:45p-6:45p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/holmes-outreach-center-thrift-store-monday-saturday-245p-645p/?need_id=1259470",
+      "start": null,
+      "end": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": true,
+        "snippet": "6:45p' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Looking for a hands-on way to make a real difference in your co"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "a3ed9c65c6f8",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Holmes Outreach Center: Thrift Store Monday- Saturday 9:15a-1:15p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/holmes-outreach-center-thrift-store-monday-saturday-915a-115p/?need_id=1259457",
+      "start": null,
+      "end": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": true,
+        "snippet": "1:15p' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Looking for a hands-on way to make a real difference in your co"
+      },
+      "high_school": "eligible_if_confirmed",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "d18823984a09",
+      "source": "svdp-br-needs",
+      "org_slug": "svdp-baton-rouge",
+      "kind": "opportunity",
+      "title": "'Holmes Outreach Center: Thrift Store Sunday 12:30p-4:30p'",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/holmes-outreach-center-thrift-store-sunday-1230p-430p/?need_id=1259506",
+      "start": null,
+      "end": null,
+      "city_key": "baton-rouge",
+      "city_matched_on": "Baton Rouge",
+      "age_rules": {
+        "ages": [
+          14
+        ],
+        "minimum_age": 14,
+        "adults_only": false,
+        "guardian_mentioned": true,
+        "snippet": "4:30p' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Looking for a hands-on way to make a real difference in your co"
+      },
+      "high_school": "eligible_if_confirmed",
       "cancelled": false,
       "review": "required"
     },
@@ -679,6 +948,28 @@
       "end": null,
       "city_key": "new-orleans",
       "city_matched_on": null,
+      "age_rules": {
+        "ages": [],
+        "minimum_age": null,
+        "adults_only": false,
+        "guardian_mentioned": false,
+        "snippet": ""
+      },
+      "high_school": "needs_review",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "66767791f61e",
+      "source": "handson-nola-needs",
+      "org_slug": "handson-new-orleans",
+      "kind": "opportunity",
+      "title": "'Lower 9th Ward home rebuild program (copy)'",
+      "url": "http://volunteer.handsonneworleans.org/need/detail/lower-9th-ward-home-rebuild-program-copy/?need_id=1342592",
+      "start": null,
+      "end": null,
+      "city_key": "new-orleans",
+      "city_matched_on": "New Orleans",
       "age_rules": {
         "ages": [],
         "minimum_age": null,
@@ -735,6 +1026,28 @@
       "review": "required"
     },
     {
+      "id": "86943f71714b",
+      "source": "handson-nola-needs",
+      "org_slug": "handson-new-orleans",
+      "kind": "opportunity",
+      "title": "'Native Plant Nursery Care'",
+      "url": "http://volunteer.handsonneworleans.org/need/detail/native-plant-nursery-care/?need_id=1351919",
+      "start": null,
+      "end": null,
+      "city_key": "new-orleans",
+      "city_matched_on": null,
+      "age_rules": {
+        "ages": [],
+        "minimum_age": null,
+        "adults_only": false,
+        "guardian_mentioned": false,
+        "snippet": ""
+      },
+      "high_school": "needs_review",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
       "id": "7bdfb84caef3",
       "source": "handson-nola-needs",
       "org_slug": "handson-new-orleans",
@@ -757,12 +1070,12 @@
       "review": "required"
     },
     {
-      "id": "53e4f96f5fc2",
+      "id": "3b281532a744",
       "source": "svdp-br-needs",
       "org_slug": "svdp-baton-rouge",
       "kind": "opportunity",
-      "title": "'Neighbors Helping Neighbors Drive Through Donation Volunteer'",
-      "url": "http://svdpbr.galaxydigital.com/need/detail/neighbors-helping-neighbors-drive-through-donation-volunteer/?need_id=1334326",
+      "title": "'Neighbors At The Table: Women and Families Shift '",
+      "url": "http://svdpbr.galaxydigital.com/need/detail/neighbors-at-the-table-women-and-families-shift-/?need_id=1260053",
       "start": null,
       "end": null,
       "city_key": "baton-rouge",
@@ -774,7 +1087,7 @@
         "minimum_age": 14,
         "adults_only": false,
         "guardian_mentioned": false,
-        "snippet": "nteer' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. Overview: Help bring hope to the table! St. Vincent de Paul of"
+        "snippet": "AL NOTE: WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 14 years of age to participate. The Sweet Dreams and Sweet Dreams Expansion Shelters, located a"
       },
       "high_school": "eligible_if_confirmed",
       "cancelled": false,
@@ -803,30 +1116,6 @@
       "review": "required"
     },
     {
-      "id": "9948134b7a7b",
-      "source": "svdp-br-needs",
-      "org_slug": "svdp-baton-rouge",
-      "kind": "opportunity",
-      "title": "'Thanksgiving Prep Dressing- River Center'",
-      "url": "http://svdpbr.galaxydigital.com/need/detail/thanksgiving-prep-dressing-river-center/?need_id=1337624",
-      "start": null,
-      "end": null,
-      "city_key": "baton-rouge",
-      "city_matched_on": "Baton Rouge",
-      "age_rules": {
-        "ages": [
-          18
-        ],
-        "minimum_age": 18,
-        "adults_only": false,
-        "guardian_mentioned": false,
-        "snippet": "enter' ' WE NO LONGER ACCEPT COURT APPOINTED VOLUNTEERISM. Please note that all volunteers must be at least 18 years of age to participate in this program. Overview What's Thanksgiving without the dressi"
-      },
-      "high_school": "not_eligible",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
       "id": "e62547c10d03",
       "source": "handson-nola-needs",
       "org_slug": "handson-new-orleans",
@@ -849,34 +1138,12 @@
       "review": "required"
     },
     {
-      "id": "2c8ffcd1bd76",
+      "id": "dfd34be13e5f",
       "source": "handson-nola-needs",
       "org_slug": "handson-new-orleans",
       "kind": "opportunity",
-      "title": "'United Way HandsOn Volunteer Center proudly serving with Ochsner at Rainbow Child Care Center'",
-      "url": "http://volunteer.handsonneworleans.org/need/detail/united-way-handson-volunteer-center-proudly-serving-with-ochsner-at-rainbow-child-care-center/?need_id=1314154",
-      "start": null,
-      "end": null,
-      "city_key": "new-orleans",
-      "city_matched_on": "Slidell",
-      "age_rules": {
-        "ages": [],
-        "minimum_age": null,
-        "adults_only": false,
-        "guardian_mentioned": false,
-        "snippet": ""
-      },
-      "high_school": "needs_review",
-      "cancelled": false,
-      "review": "required"
-    },
-    {
-      "id": "2a2f76d22ede",
-      "source": "handson-nola-needs",
-      "org_slug": "handson-new-orleans",
-      "kind": "opportunity",
-      "title": "'Volunteer with Recirculating Farms - Tuesday Afternoons @ Jackson Ave.'",
-      "url": "http://volunteer.handsonneworleans.org/need/detail/volunteer-with-recirculating-farms-tuesday-afternoons-jackson-ave./?need_id=1314839",
+      "title": "'United Way SELA Presents Martin Luther King Jr. Day of Action at John Ehret High School '",
+      "url": "http://volunteer.handsonneworleans.org/need/detail/united-way-sela-presents-martin-luther-king-jr.-day-of-action-at-john-ehret-high-school-/?need_id=1355816",
       "start": null,
       "end": null,
       "city_key": "new-orleans",
@@ -893,12 +1160,12 @@
       "review": "required"
     },
     {
-      "id": "f2b37fb76067",
+      "id": "26158500ec40",
       "source": "handson-nola-needs",
       "org_slug": "handson-new-orleans",
       "kind": "opportunity",
-      "title": "'Volunteer with Recirculating Farms - Wednesday Mornings @ Myrtle Banks'",
-      "url": "http://volunteer.handsonneworleans.org/need/detail/volunteer-with-recirculating-farms-wednesday-mornings-myrtle-banks/?need_id=1324396",
+      "title": "'United Way SELA Presents Martin Luther King Jr. Day of Action at Rainbow Child Care'",
+      "url": "http://volunteer.handsonneworleans.org/need/detail/united-way-sela-presents-martin-luther-king-jr.-day-of-action-at-rainbow-child-care/?need_id=1355823",
       "start": null,
       "end": null,
       "city_key": "new-orleans",
@@ -911,6 +1178,30 @@
         "snippet": ""
       },
       "high_school": "needs_review",
+      "cancelled": false,
+      "review": "required"
+    },
+    {
+      "id": "4b4e1721f2cc",
+      "source": "handson-nola-needs",
+      "org_slug": "handson-new-orleans",
+      "kind": "opportunity",
+      "title": "'Volunteer Tutor — After-School Reading & Math (Recurring Shifts)'",
+      "url": "http://volunteer.handsonneworleans.org/need/detail/volunteer-tutor-after-school-reading-math-recurring-shifts/?need_id=1339856",
+      "start": null,
+      "end": null,
+      "city_key": "new-orleans",
+      "city_matched_on": "New Orleans",
+      "age_rules": {
+        "ages": [
+          18
+        ],
+        "minimum_age": 18,
+        "adults_only": false,
+        "guardian_mentioned": false,
+        "snippet": "e session tutor - Arrive reliably for your chosen weekly shift(s) Requirements: Age 18+, college degree, experience working with children, background check required. '"
+      },
+      "high_school": "not_eligible",
       "cancelled": false,
       "review": "required"
     }
@@ -918,10 +1209,10 @@
   "sources": [
     {
       "id": "crcl-events",
-      "status": "ok",
-      "code": 200,
-      "items_seen": 10,
-      "candidates": 10
+      "status": "unreachable",
+      "code": null,
+      "items_seen": 0,
+      "candidates": 0
     },
     {
       "id": "handson-nola-needs",
@@ -935,7 +1226,7 @@
       "status": "ok",
       "code": 200,
       "items_seen": 15,
-      "candidates": 3
+      "candidates": 15
     },
     {
       "id": "klb-news",
