@@ -180,6 +180,16 @@
       "decision": "published",
       "decidedOn": "2026-12-25",
       "issue": 13
+    },
+    {
+      "id": "6b6fa05022",
+      "type": "event",
+      "title": "Courir du Festival 5K — Lafayette",
+      "url": "https://runsignup.com/festival5k2027",
+      "lastDay": "2027-04-24",
+      "decision": "published",
+      "decidedOn": "2026-12-27",
+      "issue": 14
     }
   ]
 }
