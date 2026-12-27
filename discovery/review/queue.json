@@ -1,4 +1,47 @@
 {
   "_comment": "Listings waiting for a ✅ or ❌ on the open review issue. Written by scripts/review/cli.ts.",
-  "items": []
+  "items": [
+    {
+      "type": "event",
+      "sourceUrl": "https://runsignup.com/festival5k2027",
+      "checked": "Race date, 8:00 AM start, venue, price and registration opening date are on the race's RunSignup page; the page names no age rules and no beneficiary beyond support for Festival International.",
+      "listing": {
+        "name": "Courir du Festival 5K — Lafayette",
+        "host": "Festival International de Louisiane",
+        "hostUrl": "https://festivalinternational.org",
+        "summary": "A 5K run in downtown Lafayette held ahead of Festival International, the city's annual francophone arts festival.",
+        "description": "The Courir du Festival 5K starts and finishes near the Scène Ochsner Lafayette General Fais Do Do stage in downtown Lafayette. The race page describes it as a way to show support for Festival International. Online registration opens January 1, 2027.",
+        "type": "walk_run",
+        "cause": "community",
+        "cityKey": "lafayette",
+        "location": "Scène Ochsner Lafayette General Fais Do Do, Jefferson St., downtown Lafayette",
+        "recurrence": "annual",
+        "typicalMonths": [
+          4
+        ],
+        "typicalTiming": "Held in April ahead of Festival International",
+        "confirmed": {
+          "startDate": "2027-04-24",
+          "time": "8:00 AM",
+          "source": "runsignup.com/festival5k2027 (“Sat April 24, 2027”)"
+        },
+        "participation": [
+          "participate"
+        ],
+        "cost": "paid",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "unverified",
+          "note": "The race page does not state age rules."
+        },
+        "registrationUrl": "https://runsignup.com/Race/LA/Lafayette/CourirduFestival5KpresentedbyStuller",
+        "infoUrl": "https://runsignup.com/festival5k2027"
+      },
+      "id": "6b6fa05022",
+      "slug": "courir-du-festival-5k-lafayette-2027",
+      "foundOn": "2026-12-27",
+      "issue": 14,
+      "state": "pending"
+    }
+  ]
 }
