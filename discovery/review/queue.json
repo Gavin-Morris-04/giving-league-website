@@ -1,4 +1,47 @@
 {
   "_comment": "Listings waiting for a ✅ or ❌ on the open review issue. Written by scripts/review/cli.ts.",
-  "items": []
+  "items": [
+    {
+      "type": "event",
+      "sourceUrl": "https://runsignup.com/Race/LA/Monroe/StVincentDePaulCommunityPharmacyPoorManSRun",
+      "checked": "Date (Saturday, February 27, 2027), 8:00 AM fun run and 8:30 AM 5K, location, fees and beneficiary are on the RunSignup race page; age rules and volunteer info aren't published.",
+      "listing": {
+        "name": "Poor Man's Run 5K — Monroe",
+        "host": "ULM College of Pharmacy",
+        "hostUrl": "https://runsignup.com/Race/LA/Monroe/StVincentDePaulCommunityPharmacyPoorManSRun",
+        "summary": "A 5K and one-mile fun run in Monroe benefiting the St. Vincent de Paul Community Pharmacy.",
+        "description": "The 10th annual Poor Man's Run is hosted by the ULM College of Pharmacy, with proceeds going to the Monroe St. Vincent de Paul Community Pharmacy, a nonprofit pharmacy that provides medications patients could not otherwise afford. The event has a 5K and a one-mile fun run, with refreshments along the course. Register online before February 26, 2027.",
+        "type": "walk_run",
+        "cause": "health",
+        "cityKey": "monroe",
+        "location": "ULM College of Pharmacy, Bienville Dr., Monroe",
+        "recurrence": "annual",
+        "typicalMonths": [
+          2
+        ],
+        "typicalTiming": "Held each February",
+        "confirmed": {
+          "startDate": "2027-02-27",
+          "time": "8:30 AM",
+          "source": "runsignup.com/Race/LA/Monroe/StVincentDePaulCommunityPharmacyPoorManSRun (“Saturday, February 27, 2027”)"
+        },
+        "participation": [
+          "participate"
+        ],
+        "cost": "paid",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "yes",
+          "note": "Age rules aren't published on the race page."
+        },
+        "registrationUrl": "https://runsignup.com/Race/LA/Monroe/StVincentDePaulCommunityPharmacyPoorManSRun",
+        "infoUrl": "https://runsignup.com/Race/LA/Monroe/StVincentDePaulCommunityPharmacyPoorManSRun"
+      },
+      "id": "dac49a85d5",
+      "slug": "poor-man-s-run-5k-monroe-2027",
+      "foundOn": "2026-12-29",
+      "issue": 15,
+      "state": "pending"
+    }
+  ]
 }
