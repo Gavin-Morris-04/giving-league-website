@@ -40,7 +40,49 @@
       "id": "dac49a85d5",
       "slug": "poor-man-s-run-5k-monroe-2027",
       "foundOn": "2026-12-29",
-      "issue": 15,
+      "issue": 16,
+      "state": "pending"
+    },
+    {
+      "type": "event",
+      "sourceUrl": "https://runsignup.com/Race/LA/Hammond/HammondRotaryShamrockRun",
+      "checked": "Host (Hammond Rotary Club), date (Saturday, March 20, 2027) and location are on the RunSignup race page; the beneficiary, start time, fees and age rules aren't published there.",
+      "listing": {
+        "name": "Shamrock Charity Run — Hammond",
+        "host": "Hammond Rotary Club",
+        "hostUrl": "https://runsignup.com/Race/LA/Hammond/HammondRotaryShamrockRun",
+        "summary": "A charity run in Hammond hosted by the Hammond Rotary Club.",
+        "description": "The Hammond Rotary Club hosts its Shamrock Charity Run at the Louisiana Renaissance Festival fairgrounds in Hammond. Runners sign up online through the race page, which also invites people to volunteer or become sponsors. The page does not name the charity that benefits.",
+        "type": "walk_run",
+        "cause": "community",
+        "cityKey": "hammond",
+        "location": "Louisiana Renaissance Festival fairgrounds, Hammond",
+        "recurrence": "annual",
+        "typicalMonths": [
+          3
+        ],
+        "typicalTiming": "Listed for March",
+        "confirmed": {
+          "startDate": "2027-03-20",
+          "source": "runsignup.com/Race/LA/Hammond/HammondRotaryShamrockRun (“Saturday, March 20, 2027”)"
+        },
+        "participation": [
+          "participate",
+          "volunteer"
+        ],
+        "cost": "unverified",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "yes",
+          "note": "Age rules aren't published on the race page."
+        },
+        "registrationUrl": "https://runsignup.com/Race/LA/Hammond/HammondRotaryShamrockRun",
+        "infoUrl": "https://runsignup.com/Race/LA/Hammond/HammondRotaryShamrockRun"
+      },
+      "id": "e53504e4d4",
+      "slug": "shamrock-charity-run-hammond-2027",
+      "foundOn": "2027-01-01",
+      "issue": 16,
       "state": "pending"
     }
   ]
