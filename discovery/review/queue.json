@@ -40,7 +40,7 @@
       "id": "dac49a85d5",
       "slug": "poor-man-s-run-5k-monroe-2027",
       "foundOn": "2026-12-29",
-      "issue": 16,
+      "issue": 17,
       "state": "pending"
     },
     {
@@ -82,7 +82,50 @@
       "id": "e53504e4d4",
       "slug": "shamrock-charity-run-hammond-2027",
       "foundOn": "2027-01-01",
-      "issue": 16,
+      "issue": 17,
+      "state": "pending"
+    },
+    {
+      "type": "event",
+      "sourceUrl": "https://runsignup.com/Race/LA/BatonRouge/ActiveforAutism5KRunWalkFunFest",
+      "checked": "Date (April 3, 2027), 8:00 AM 5K start, Pennington Biomedical venue, fees and host are on the RunSignup race page; age rules aren't published, and the page only links to volunteer info.",
+      "listing": {
+        "name": "Active for Autism 5K Run/Walk Fun Fest — Baton Rouge",
+        "host": "Families Helping Families of Greater Baton Rouge",
+        "hostUrl": "https://runsignup.com/Race/LA/BatonRouge/ActiveforAutism5KRunWalkFunFest",
+        "summary": "A 5K run, walk and family fun fest in Baton Rouge that supports Families Helping Families of Greater Baton Rouge.",
+        "description": "Families Helping Families of Greater Baton Rouge hosts this event to promote autism awareness, acceptance and inclusion. It includes a 5K run, a walk, and a team obstacle course, along with community activities. The page says children and adults of all abilities are welcome.",
+        "type": "walk_run",
+        "cause": "community",
+        "cityKey": "baton-rouge",
+        "location": "Pennington Biomedical Research Center, Perkins Rd., Baton Rouge",
+        "recurrence": "unconfirmed",
+        "typicalMonths": [
+          4
+        ],
+        "typicalTiming": "Listed for April",
+        "confirmed": {
+          "startDate": "2027-04-03",
+          "time": "8:00 AM",
+          "source": "runsignup.com/Race/LA/BatonRouge/ActiveforAutism5KRunWalkFunFest (“April 3, 2027”)"
+        },
+        "participation": [
+          "participate",
+          "fundraise"
+        ],
+        "cost": "paid",
+        "audience": {
+          "highSchool": "unverified",
+          "college": "yes",
+          "note": "No age rules are published; the page says children and adults of all abilities are welcome."
+        },
+        "registrationUrl": "https://runsignup.com/Race/LA/BatonRouge/ActiveforAutism5KRunWalkFunFest",
+        "infoUrl": "https://runsignup.com/Race/LA/BatonRouge/ActiveforAutism5KRunWalkFunFest"
+      },
+      "id": "ea01590f77",
+      "slug": "active-for-autism-5k-run-walk-fun-fest-baton-rouge-2027",
+      "foundOn": "2027-01-02",
+      "issue": 17,
       "state": "pending"
     }
   ]
